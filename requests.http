@@ -1,0 +1,26 @@
+### VS Code "REST Client" extension format (or copy into Postman)
+
+### Health
+GET http://localhost:5000/health
+
+### Signup
+POST http://localhost:5000/api/auth/signup
+Content-Type: application/json
+
+{ "name": "Sudi", "email": "sudi@test.com", "password": "123456" }
+
+### Login
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{ "email": "demo@demo.com", "password": "demo1234" }
+
+### List items
+GET http://localhost:5000/api/items
+
+### Create item (paste your token)
+POST http://localhost:5000/api/items
+Content-Type: application/json
+Authorization: Bearer YOUR_TOKEN_HERE
+
+{ "title": "My new item", "description": "hello" }
